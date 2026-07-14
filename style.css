@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+.header {
+  background-color: #bfd9db;
+  padding: 25px;
+}
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: #000;
+}
+.logo-highlight {
+  color: #007bff;
+}
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+.nav-links a {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #333;
+  font-size: 30px;
+}
+.login-signup a {
+  text-decoration: none;
+  color: #333;
+  text-transform: uppercase;
+  font-size: 30px;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+}
+
+.banner-text {
+  font-size: 64px;
+  font-weight: bold;
+}
+.banner-text h1 {
+  font-size: 60px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  color: grey;
+}
+.banner-text p {
+  font-size: 24px;
+  margin-top: 10px;
+}
+.banner-left {
+  width: 50%;
+}
+.banner-right {
+  width: 50%;
+}
+.banner-right img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.banner-buttons button {
+  margin-top: 20px;
+  background-color: #e05385;
+  text-decoration: none;
+  font-size: 20px;
+  border-radius: 5px;
+}
+.three-points {
+  width: 90%;
+  margin: auto;
+  background-color: #fdf3f7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+  gap: 25px;
+}
+.point {
+  flex: 1;
+  background: white;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 10px;
+}
+.pet-journey {
+  width: 90%;
+  margin: 80px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+.pet-journey-img img {
+  flex: 1;
+}
+.pet-journey-img img {
+  width: 100%;
+  display: block;
+}
+.pet-journey-text {
+  flex: 1;
+}
+.pet-journey-text h1 {
+  font-size: 56px;
+  color: #333;
+  margin-bottom: 20px;
+}
+.pet-journey-text p {
+  font-size: 22px;
+  line-height: 1.8;
+  color: #666;
+}
+.services {
+  width: 90%;
+  margin: 80px auto;
+}
+.service-model {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+.service-description {
+  font-size: 22px;
+  line-height: 1.8;
+  color: #666;
+  margin-bottom: 35px;
+}
+.service-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.service-image img {
+  width: 450px;
+}
+
+.pet-discount {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+}
+.capsule {
+  display: inline-block;
+  padding: 15px 40px;
+  border: 2px solid #d85a8b;
+  border-radius: 50px;
+  color: #e05385;
+}
+.service-title {
+  font-size: 56px;
+  color: #333;
+  margin-bottom: 20px;
+}
+.contact-us{
+    width:100%;
+    padding:80px 0;
+    background:#eefbff;
+}
+.contact-heading{
+    text-align:center;
+    margin-bottom:80px;
+}
